@@ -6,7 +6,7 @@ window.WORKS = [
     "entry": "かけ算",
     "mathematics": "剰余と曲線",
     "question": "かける数を変えると、どんな曲線が現れる？",
-    "video": "videos/CARDIO_FHD.mp4",
+    "video": "videos/CARDIO_FHD_web.mp4",
     "poster": "thumbnails/cardio.jpg",
     "available": true,
     "hasPoster": true,
