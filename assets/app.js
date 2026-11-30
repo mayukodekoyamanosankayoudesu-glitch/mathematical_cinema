@@ -1,6 +1,6 @@
 'use strict';
 /* MATHEMATICAL CINEMA：ホワイエの「織機」、展示室、上映室 */
-const ROOT = '';
+const ROOT = document.documentElement.dataset.root || '';  // museum/ からは '../'
 const WORKS = window.WORKS || [];
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $ = s => document.querySelector(s);
