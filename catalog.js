@@ -280,7 +280,7 @@ window.WORKS = [
     "entry": "図形・角度",
     "mathematics": "平面充填・多面体",
     "question": "どんな形なら、しきつめられるのだろう？",
-    "video": "videos/TESSELLA_REFINED.mp4",
+    "video": "videos/TESSELLA_REFINED_web.mp4",
     "poster": "thumbnails/tessella.jpg",
     "available": true,
     "hasPoster": true,
