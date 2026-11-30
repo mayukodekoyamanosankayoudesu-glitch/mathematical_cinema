@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="算数から、数学へ。数と形の映像美術館。">
 <title>MATHEMATICAL CINEMA — 算数から、数学へ。</title>
-<link rel="stylesheet" href="assets/quick.css?v=a50dc725">
+<link rel="stylesheet" href="assets/quick.css?v=2de278dd">
 <script defer src="catalog.js?v=2918dd32"></script>
 <script defer src="assets/quick.js?v=3dcc4fed"></script>
 </head>
 <body>
 <header class="bar">
   <span class="brand">MATHEMATICAL <b>CINEMA</b></span>
-  <a class="slow" href="museum/">じっくり見る →</a>
+  <nav class="top-nav"><a class="about-link" href="#about">この美術館について</a><a class="slow" href="museum/">じっくり見る →</a></nav>
 </header>
 
 <main>
@@ -32,7 +32,23 @@
 
   <section id="films" class="films" aria-label="作品"></section>
 
-  <p class="to-slow"><a href="museum/">ゆっくり鑑賞したいときは、じっくり見る美術館へ →</a></p>
+  <!-- この美術館について -->
+  <section id="about" class="about" aria-labelledby="about-title">
+    <p class="eyebrow">ABOUT THIS MUSEUM</p>
+    <h2 id="about-title">算数から、数学へ。<br>数と形の映像美術館。</h2>
+    <p class="about-lead">美しいから、見入ってしまう。<br>見入っているうちに、数学が見えてくる。</p>
+    <p>小学校で学ぶ数や図形を入り口に、年齢を問わず数学の世界を鑑賞する映像美術館です。映像の形も動きも、数学のきまりそのものから生まれています。</p>
+    <ol class="howto">
+      <li><b>さわる</b><span>上の模様を左右になぞると、かける数が変わり、形が生まれ変わります。</span></li>
+      <li><b>見る</b><span>作品を押せば、すぐに上映。「⚡見どころから」で、驚きの場面から見られます。</span></li>
+      <li><b>知る</b><span>見たあとで「解説」を開くと、映像の中にある数学がわかります。</span></li>
+    </ol>
+    <div class="doors">
+      <div class="door here"><b>すぐ見る（このページ）</b><span>短い時間で、驚きの場面から。</span></div>
+      <a class="door" href="museum/"><b>じっくり見る美術館 →</b><span>1作品ずつ、問いから余韻まで、ゆっくり鑑賞します。</span></a>
+    </div>
+    <p class="fine">映像は音が出ます。広告やアクセス解析はありません。</p>
+  </section>
 </main>
 
 <!-- プレーヤー：押したらすぐ再生 -->

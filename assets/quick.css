@@ -50,6 +50,31 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .btn:hover{border-color:var(--gold-dim);background:#ddc18f10}
 .btn.hot{border-color:var(--gold);color:var(--gold)}
 .btn.hot::before{content:"⚡"}
+/* この美術館について */
+.top-nav{display:flex;gap:20px;align-items:center}
+.about-link{font-size:12px;color:var(--muted);letter-spacing:.08em}
+.about-link:hover{color:var(--ink)}
+.about{max-width:980px;margin:10px auto 0;padding:56px 6vw 70px;border-top:1px solid var(--line)}
+.about .eyebrow{margin:0 0 12px;font:600 11px/1 var(--sans);letter-spacing:.3em;color:var(--gold)}
+.about h2{margin:0 0 14px;font:400 clamp(24px,3vw,36px)/1.5 var(--serif)}
+.about-lead{margin:0 0 18px;font:400 17px/2 var(--serif);color:#e2e6ec}
+.about>p{color:#cfd6df;font-size:14.5px;max-width:640px;word-break:auto-phrase}
+.howto{list-style:none;counter-reset:s;margin:28px 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.howto li{counter-increment:s;border:1px solid var(--line);background:#0d1420;padding:16px 16px 18px}
+.howto li::before{content:counter(s);display:block;font:400 26px/1 var(--latin);color:var(--gold);margin-bottom:8px}
+.howto b{display:block;font:500 17px/1.4 var(--serif);margin-bottom:6px}
+.howto span{font-size:13.5px;color:#c7d0db;line-height:1.8}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 20px}
+.door{display:block;padding:16px 18px;border:1px solid var(--line);border-radius:4px}
+.door b{display:block;font-weight:500;margin-bottom:4px}
+.door span{font-size:13px;color:var(--muted)}
+.door.here{border-color:var(--gold-dim)}
+.door.here b{color:var(--gold)}
+a.door{transition:border-color var(--fast),background var(--fast)}
+a.door:hover{border-color:var(--gold);background:#ddc18f10}
+.fine{font-size:12px!important;color:var(--muted)!important}
+@media (max-width:760px){.howto,.doors{grid-template-columns:1fr}}
+@media (max-width:420px){.about-link{display:none}}
 .to-slow{text-align:center;margin:0 0 60px;font-size:13px;color:var(--muted)}
 .to-slow a{border-bottom:1px solid var(--line)}
 
